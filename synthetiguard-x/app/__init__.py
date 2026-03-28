@@ -1,0 +1,1 @@
+"""SynthetiGuard-X application package."""

@@ -1,0 +1,73 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Build / temporary
+build/
+tmp/
+temp/
+
+# Project generated artifacts
+artifacts/
+**/artifacts/
+**/models/
+**/faiss/
+**/reports/
+
+# Data outputs (keep source samples in raw if needed)
+data/processed/
+data/synthetic/
+synthetiguard-x/data/synthetic/
+
+# SQLite / DB
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated report documents
+*AutoRecovered*.docx
+SynthetiGuard-X_Project_Report*.docx

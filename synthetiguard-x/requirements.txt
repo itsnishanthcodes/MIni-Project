@@ -1,0 +1,38 @@
+# API and server
+fastapi>=0.111.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+pydantic>=2.7.0,<3.0.0
+pydantic-settings>=2.3.0,<3.0.0
+python-multipart>=0.0.9,<1.0.0
+orjson>=3.10.0,<4.0.0
+
+# Orchestration and agent stack
+langchain>=0.3.0,<0.4.0
+langchain-community>=0.3.0,<0.4.0
+langchain-openai>=0.2.0,<0.3.0
+langchain-groq>=0.1.0,<0.2.0
+groq>=0.9.0,<1.0.0
+
+# Synthetic data engine
+sdv>=1.15.0,<2.0.0
+pandas>=2.2.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+
+# Statistical validation
+scipy>=1.13.0,<2.0.0
+scikit-learn>=1.5.0,<2.0.0
+joblib>=1.4.0,<2.0.0
+
+# Explainability
+shap>=0.46.0,<1.0.0
+lime>=0.2.0.1,<1.0.0
+
+# Schema graph and memory
+networkx>=3.3,<4.0.0
+faiss-cpu>=1.8.0,<2.0.0
+
+# Reliability and testing
+tenacity>=8.3.0,<9.0.0
+httpx>=0.27.0,<1.0.0
+pytest>=8.2.0,<9.0.0
+pytest-asyncio>=0.23.0,<1.0.0

@@ -1,0 +1,51 @@
+customer_id,age,gender,tenure_months,monthly_charges,total_charges,contract_type,internet_service,has_tech_support,payment_method,churn
+C001,25,Male,12,45.5,546.0,Month-to-month,Fiber,No,UPI,Yes
+C002,34,Female,24,65.0,1560.0,One year,DSL,Yes,Credit Card,No
+C003,29,Male,6,55.0,330.0,Month-to-month,Fiber,No,UPI,Yes
+C004,45,Female,48,75.0,3600.0,Two year,DSL,Yes,Debit Card,No
+C005,52,Male,36,80.0,2880.0,Two year,Fiber,Yes,Net Banking,No
+C006,23,Female,3,40.0,120.0,Month-to-month,DSL,No,UPI,Yes
+C007,31,Male,18,60.0,1080.0,One year,Fiber,Yes,Credit Card,No
+C008,40,Female,60,90.0,5400.0,Two year,Fiber,Yes,Debit Card,No
+C009,27,Male,9,50.0,450.0,Month-to-month,DSL,No,UPI,Yes
+C010,36,Female,30,70.0,2100.0,One year,Fiber,Yes,Net Banking,No
+C011,48,Male,54,85.0,4590.0,Two year,Fiber,Yes,Credit Card,No
+C012,22,Female,2,35.0,70.0,Month-to-month,DSL,No,UPI,Yes
+C013,33,Male,15,58.0,870.0,One year,Fiber,Yes,Debit Card,No
+C014,41,Female,42,78.0,3276.0,Two year,Fiber,Yes,Net Banking,No
+C015,55,Male,60,95.0,5700.0,Two year,Fiber,Yes,Credit Card,No
+C016,26,Female,8,48.0,384.0,Month-to-month,DSL,No,UPI,Yes
+C017,37,Male,20,62.0,1240.0,One year,Fiber,Yes,Debit Card,No
+C018,44,Female,50,88.0,4400.0,Two year,Fiber,Yes,Net Banking,No
+C019,28,Male,10,52.0,520.0,Month-to-month,DSL,No,UPI,Yes
+C020,39,Female,28,68.0,1904.0,One year,Fiber,Yes,Credit Card,No
+C021,50,Male,55,82.0,4510.0,Two year,Fiber,Yes,Debit Card,No
+C022,24,Female,5,42.0,210.0,Month-to-month,DSL,No,UPI,Yes
+C023,35,Male,22,66.0,1452.0,One year,Fiber,Yes,Net Banking,No
+C024,47,Female,46,79.0,3634.0,Two year,Fiber,Yes,Credit Card,No
+C025,53,Male,58,92.0,5336.0,Two year,Fiber,Yes,Debit Card,No
+C026,21,Female,1,30.0,30.0,Month-to-month,DSL,No,UPI,Yes
+C027,32,Male,14,57.0,798.0,One year,Fiber,Yes,Net Banking,No
+C028,43,Female,40,77.0,3080.0,Two year,Fiber,Yes,Credit Card,No
+C029,56,Male,60,96.0,5760.0,Two year,Fiber,Yes,Debit Card,No
+C030,27,Female,7,49.0,343.0,Month-to-month,DSL,No,UPI,Yes
+C031,38,Male,25,64.0,1600.0,One year,Fiber,Yes,Net Banking,No
+C032,46,Female,52,87.0,4524.0,Two year,Fiber,Yes,Credit Card,No
+C033,30,Male,11,54.0,594.0,Month-to-month,DSL,No,UPI,Yes
+C034,42,Female,38,76.0,2888.0,Two year,Fiber,Yes,Debit Card,No
+C035,51,Male,57,91.0,5187.0,Two year,Fiber,Yes,Net Banking,No
+C036,23,Female,4,38.0,152.0,Month-to-month,DSL,No,UPI,Yes
+C037,34,Male,19,61.0,1159.0,One year,Fiber,Yes,Credit Card,No
+C038,45,Female,49,86.0,4214.0,Two year,Fiber,Yes,Debit Card,No
+C039,29,Male,13,56.0,728.0,Month-to-month,DSL,No,UPI,Yes
+C040,37,Female,27,67.0,1809.0,One year,Fiber,Yes,Net Banking,No
+C041,49,Male,53,83.0,4399.0,Two year,Fiber,Yes,Credit Card,No
+C042,26,Female,6,47.0,282.0,Month-to-month,DSL,No,UPI,Yes
+C043,31,Male,17,59.0,1003.0,One year,Fiber,Yes,Debit Card,No
+C044,44,Female,45,81.0,3645.0,Two year,Fiber,Yes,Net Banking,No
+C045,52,Male,56,90.0,5040.0,Two year,Fiber,Yes,Credit Card,No
+C046,22,Female,3,36.0,108.0,Month-to-month,DSL,No,UPI,Yes
+C047,36,Male,21,63.0,1323.0,One year,Fiber,Yes,Debit Card,No
+C048,48,Female,51,84.0,4284.0,Two year,Fiber,Yes,Net Banking,No
+C049,28,Male,9,53.0,477.0,Month-to-month,DSL,No,UPI,Yes
+C050,39,Female,29,69.0,2001.0,One year,Fiber,Yes,Credit Card,No

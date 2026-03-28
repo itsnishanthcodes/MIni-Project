@@ -1,0 +1,533 @@
+{
+  "a04bd36a-d35e-4019-8e6f-7c82c87853e0": {
+    "dataset_id": "a04bd36a-d35e-4019-8e6f-7c82c87853e0",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\a04bd36a-d35e-4019-8e6f-7c82c87853e0_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "9be6d9ee-4744-4f50-ae74-f97b5a66e44b": {
+    "dataset_id": "9be6d9ee-4744-4f50-ae74-f97b5a66e44b",
+    "file_name": "example_customer_churn.csv",
+    "path": "data\\raw\\9be6d9ee-4744-4f50-ae74-f97b5a66e44b_example_customer_churn.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "14256d59-8de5-4a3e-ba60-fb3de38a59d5": {
+    "dataset_id": "14256d59-8de5-4a3e-ba60-fb3de38a59d5",
+    "file_name": "example_customer_churn.csv",
+    "path": "data\\raw\\14256d59-8de5-4a3e-ba60-fb3de38a59d5_example_customer_churn.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "dd9e3619-bee5-425b-9bd9-b0ea2831964b": {
+    "dataset_id": "dd9e3619-bee5-425b-9bd9-b0ea2831964b",
+    "file_name": "example_customer_churn.csv",
+    "path": "data\\raw\\dd9e3619-bee5-425b-9bd9-b0ea2831964b_example_customer_churn.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "8b1290fd-90ae-490c-8a63-06a0023264fe": {
+    "dataset_id": "8b1290fd-90ae-490c-8a63-06a0023264fe",
+    "file_name": "example_customer_churn.csv",
+    "path": "data\\raw\\8b1290fd-90ae-490c-8a63-06a0023264fe_example_customer_churn.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "850896d5-3911-4670-a83f-2abc94db088f": {
+    "dataset_id": "850896d5-3911-4670-a83f-2abc94db088f",
+    "file_name": "example_customer_churn.csv",
+    "path": "data\\raw\\850896d5-3911-4670-a83f-2abc94db088f_example_customer_churn.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "d0e2c4bc-1a18-4af8-9d26-b3aa852d9046": {
+    "dataset_id": "d0e2c4bc-1a18-4af8-9d26-b3aa852d9046",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\d0e2c4bc-1a18-4af8-9d26-b3aa852d9046_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "17c85b0a-9fe1-4826-9a54-beb0154c91a6": {
+    "dataset_id": "17c85b0a-9fe1-4826-9a54-beb0154c91a6",
+    "file_name": "example_customer_churn.csv",
+    "path": "data\\raw\\17c85b0a-9fe1-4826-9a54-beb0154c91a6_example_customer_churn.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "b417f520-c6c2-4ff3-90a2-bcdd734934f1": {
+    "dataset_id": "b417f520-c6c2-4ff3-90a2-bcdd734934f1",
+    "file_name": "sample.csv",
+    "path": "data\\raw\\b417f520-c6c2-4ff3-90a2-bcdd734934f1_sample.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "0bc7f124-1d6f-4d1d-8594-28eecac5560e": {
+    "dataset_id": "0bc7f124-1d6f-4d1d-8594-28eecac5560e",
+    "file_name": "sample.csv",
+    "path": "data\\raw\\0bc7f124-1d6f-4d1d-8594-28eecac5560e_sample.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "1062aff6-c589-4aff-a1b5-cbc5b25430c3": {
+    "dataset_id": "1062aff6-c589-4aff-a1b5-cbc5b25430c3",
+    "file_name": "sample.csv",
+    "path": "data\\raw\\1062aff6-c589-4aff-a1b5-cbc5b25430c3_sample.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "1c06e97e-aeb2-43cd-b8e8-b7449fff9156": {
+    "dataset_id": "1c06e97e-aeb2-43cd-b8e8-b7449fff9156",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\1c06e97e-aeb2-43cd-b8e8-b7449fff9156_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "4bbbe6d0-3a41-4ccd-9f60-64ab607f1968": {
+    "dataset_id": "4bbbe6d0-3a41-4ccd-9f60-64ab607f1968",
+    "file_name": "sample.csv",
+    "path": "data\\raw\\4bbbe6d0-3a41-4ccd-9f60-64ab607f1968_sample.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "a645fc86-d7a7-4ebb-81cd-e3140c7e591f": {
+    "dataset_id": "a645fc86-d7a7-4ebb-81cd-e3140c7e591f",
+    "file_name": "sample.csv",
+    "path": "data\\raw\\a645fc86-d7a7-4ebb-81cd-e3140c7e591f_sample.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "56aeee8d-0423-40fe-aa82-903ddc934a98": {
+    "dataset_id": "56aeee8d-0423-40fe-aa82-903ddc934a98",
+    "file_name": "sample.csv",
+    "path": "data\\raw\\56aeee8d-0423-40fe-aa82-903ddc934a98_sample.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "a584df9f-f3f3-4627-8fa1-505c7b2d70e7": {
+    "dataset_id": "a584df9f-f3f3-4627-8fa1-505c7b2d70e7",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\a584df9f-f3f3-4627-8fa1-505c7b2d70e7_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "6aa7dd9a-b6f3-4d94-a775-899ad91a41d7": {
+    "dataset_id": "6aa7dd9a-b6f3-4d94-a775-899ad91a41d7",
+    "file_name": "sample.csv",
+    "path": "data\\raw\\6aa7dd9a-b6f3-4d94-a775-899ad91a41d7_sample.csv",
+    "rows": 20,
+    "columns": [
+      "customer_id",
+      "age",
+      "tenure_months",
+      "monthly_spend",
+      "plan_type",
+      "region",
+      "churned"
+    ]
+  },
+  "df92a615-8b8d-474b-b890-399027bd254d": {
+    "dataset_id": "df92a615-8b8d-474b-b890-399027bd254d",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\df92a615-8b8d-474b-b890-399027bd254d_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "87231755-8f49-41b0-8a19-0fcee914c188": {
+    "dataset_id": "87231755-8f49-41b0-8a19-0fcee914c188",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\87231755-8f49-41b0-8a19-0fcee914c188_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "770a85c8-f7fb-44ec-b260-72211f45863d": {
+    "dataset_id": "770a85c8-f7fb-44ec-b260-72211f45863d",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\770a85c8-f7fb-44ec-b260-72211f45863d_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "98207349-c4b5-4f93-a34f-935af7365fdb": {
+    "dataset_id": "98207349-c4b5-4f93-a34f-935af7365fdb",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\98207349-c4b5-4f93-a34f-935af7365fdb_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "aa85f311-af6e-438a-9496-55eeb1ddd488": {
+    "dataset_id": "aa85f311-af6e-438a-9496-55eeb1ddd488",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\aa85f311-af6e-438a-9496-55eeb1ddd488_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "c4896be5-bd70-4a2b-81db-9b25531cd7e6": {
+    "dataset_id": "c4896be5-bd70-4a2b-81db-9b25531cd7e6",
+    "file_name": "df92a615-8b8d-474b-b890-399027bd254d_customer.csv",
+    "path": "data\\raw\\c4896be5-bd70-4a2b-81db-9b25531cd7e6_df92a615-8b8d-474b-b890-399027bd254d_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "56dd48e4-2b82-43d8-a66a-ccc9fecd509b": {
+    "dataset_id": "56dd48e4-2b82-43d8-a66a-ccc9fecd509b",
+    "file_name": "df92a615-8b8d-474b-b890-399027bd254d_customer.csv",
+    "path": "data\\raw\\56dd48e4-2b82-43d8-a66a-ccc9fecd509b_df92a615-8b8d-474b-b890-399027bd254d_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "df8c0d06-e350-4c22-a5e0-0b250574adec": {
+    "dataset_id": "df8c0d06-e350-4c22-a5e0-0b250574adec",
+    "file_name": "df92a615-8b8d-474b-b890-399027bd254d_customer.csv",
+    "path": "data\\raw\\df8c0d06-e350-4c22-a5e0-0b250574adec_df92a615-8b8d-474b-b890-399027bd254d_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "b7e1a067-c507-44e4-9565-910089afbc1a": {
+    "dataset_id": "b7e1a067-c507-44e4-9565-910089afbc1a",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\b7e1a067-c507-44e4-9565-910089afbc1a_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "b9216662-c622-4338-802f-291e90fff5ea": {
+    "dataset_id": "b9216662-c622-4338-802f-291e90fff5ea",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\b9216662-c622-4338-802f-291e90fff5ea_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "73f5d8c3-6261-408f-9208-e542ff8b6f39": {
+    "dataset_id": "73f5d8c3-6261-408f-9208-e542ff8b6f39",
+    "file_name": "Accelerometer.csv",
+    "path": "data\\raw\\73f5d8c3-6261-408f-9208-e542ff8b6f39_Accelerometer.csv",
+    "rows": 94627,
+    "columns": [
+      "Timestamp",
+      "Milliseconds",
+      "X",
+      "Y",
+      "Z"
+    ]
+  },
+  "76fe04d2-f960-4643-81cd-9575c208d7fa": {
+    "dataset_id": "76fe04d2-f960-4643-81cd-9575c208d7fa",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\76fe04d2-f960-4643-81cd-9575c208d7fa_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "887f9d58-268c-4c67-91b3-92a9b32d74ad": {
+    "dataset_id": "887f9d58-268c-4c67-91b3-92a9b32d74ad",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\887f9d58-268c-4c67-91b3-92a9b32d74ad_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  },
+  "005fb068-8326-4dd3-abd7-344d0db440c4": {
+    "dataset_id": "005fb068-8326-4dd3-abd7-344d0db440c4",
+    "file_name": "customer.csv",
+    "path": "data\\raw\\005fb068-8326-4dd3-abd7-344d0db440c4_customer.csv",
+    "rows": 50,
+    "columns": [
+      "customer_id",
+      "age",
+      "gender",
+      "tenure_months",
+      "monthly_charges",
+      "total_charges",
+      "contract_type",
+      "internet_service",
+      "has_tech_support",
+      "payment_method",
+      "churn"
+    ]
+  }
+}
